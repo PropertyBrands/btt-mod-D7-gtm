@@ -232,6 +232,7 @@ EOS;
   
   if (!$variables['gtm_load_on_user_interaction']) {
     $script = $script_loader;
+    $noscript = '';
     dpm('hello script loader');
   }
   
