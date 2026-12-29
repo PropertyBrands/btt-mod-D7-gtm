@@ -220,6 +220,8 @@ EOS;
   if ($variables['btm_cookie_compliance_enable']) {
     $script = $script_cookie_compliance;
   }
+  
+  dpm($variables);
 
   return $noscript . $script;
 }
