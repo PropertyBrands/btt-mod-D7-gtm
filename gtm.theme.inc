@@ -217,8 +217,21 @@ EOS;
 </script>
 EOS;
 
+  $script_loader = <<<EOS
+    <script async src="https://www.googletagmanager.com/gtm.js?id={$id}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+EOS;    
+
   if ($variables['btm_cookie_compliance_enable']) {
     $script = $script_cookie_compliance;
+  }
+  
+  if (!$variables['gtm_load_on_user_interaction']) {
+    $script = $script_loader;
   }
   
   dpm($variables);
