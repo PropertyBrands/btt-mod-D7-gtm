@@ -224,7 +224,7 @@ EOS;
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
     </script>
-EOS;    
+EOS;
 
   if ($variables['btm_cookie_compliance_enable']) {
     $script = $script_cookie_compliance;
