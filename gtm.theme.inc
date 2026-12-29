@@ -234,8 +234,6 @@ EOS;
     $script = $script_loader;
   }
   
-  dpm($variables);
-
   return $noscript . $script;
 }
 
